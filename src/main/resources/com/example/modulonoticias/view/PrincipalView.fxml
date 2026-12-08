@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane fx:id="raiz"
+            xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.modulonoticias.controller.PrincipalController">
+
+    <top>
+        <HBox styleClass="barra-topo" alignment="CENTER_LEFT" spacing="6">
+            <padding><Insets top="10" right="16" bottom="10" left="16"/></padding>
+
+            <Label text="Museu Treze de Maio" styleClass="titulo-topo"/>
+            <Region minWidth="16"/>
+
+            <Button fx:id="btnFeed" text="Feed" onAction="#onFeed" styleClass="botao-menu"/>
+            <Button fx:id="btnNoticias" text="Gerenciar notícias" onAction="#onNoticias" styleClass="botao-menu"/>
+            <Button fx:id="btnCategorias" text="Categorias" onAction="#onCategorias" styleClass="botao-menu"/>
+            <Button fx:id="btnUsuarios" text="Usuários" onAction="#onUsuarios" styleClass="botao-menu"/>
+            <Button fx:id="btnPerfil" text="Meu perfil" onAction="#onPerfil" styleClass="botao-menu"/>
+
+            <Region HBox.hgrow="ALWAYS"/>
+
+            <Label fx:id="lblUsuario" styleClass="usuario-topo"/>
+            <Button text="Sair" onAction="#onSair" styleClass="botao-sair"/>
+        </HBox>
+    </top>
+</BorderPane>

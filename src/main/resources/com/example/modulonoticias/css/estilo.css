@@ -1,0 +1,116 @@
+/* Estilo do Módulo de Notícias - Museu Treze de Maio */
+
+.root {
+    -cor-primaria: #7a3b16;
+    -cor-primaria-escura: #5a2a0e;
+    -cor-destaque: #c8902a;
+    -cor-fundo: #f6f1ea;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-font-size: 13px;
+    -fx-background-color: -cor-fundo;
+}
+
+/* ---------- Login / cadastro ---------- */
+.fundo-login {
+    -fx-background-color: linear-gradient(to bottom right, #7a3b16, #c8902a);
+}
+
+.cartao {
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.25), 18, 0, 0, 4);
+}
+
+.titulo-app {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -cor-primaria;
+}
+
+.subtitulo {
+    -fx-font-size: 14px;
+    -fx-text-fill: #6b6b6b;
+}
+
+/* ---------- Botões ---------- */
+.botao-primario {
+    -fx-background-color: -cor-primaria;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+.botao-primario:hover { -fx-background-color: -cor-primaria-escura; }
+
+.botao-perigo { -fx-text-fill: #a11d1d; }
+
+/* ---------- Barra superior ---------- */
+.barra-topo { -fx-background-color: -cor-primaria; }
+
+.titulo-topo {
+    -fx-text-fill: white;
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+}
+
+.botao-menu {
+    -fx-background-color: transparent;
+    -fx-text-fill: #f3e3d3;
+    -fx-cursor: hand;
+}
+.botao-menu:hover { -fx-background-color: rgba(255, 255, 255, 0.15); }
+.menu-ativo {
+    -fx-background-color: rgba(255, 255, 255, 0.25);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.usuario-topo { -fx-text-fill: #f3e3d3; -fx-padding: 0 8 0 0; }
+
+.botao-sair {
+    -fx-background-color: #f3e3d3;
+    -fx-text-fill: -cor-primaria;
+}
+
+/* ---------- Conteúdo ---------- */
+.conteudo { -fx-background-color: -cor-fundo; }
+.conteudo > .viewport { -fx-background-color: -cor-fundo; }
+
+.titulo-pagina {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -cor-primaria;
+}
+
+.subtitulo-form {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #444;
+}
+
+/* ---------- Feed ---------- */
+.feed-info { -fx-text-fill: #777; -fx-font-size: 12px; }
+
+.etiqueta-categoria {
+    -fx-background-color: #efe3d5;
+    -fx-text-fill: -cor-primaria;
+    -fx-background-radius: 10;
+    -fx-padding: 2 8 2 8;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+/* ---------- Visualização da notícia ---------- */
+.artigo-titulo {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #222;
+}
+.artigo-resumo {
+    -fx-font-size: 15px;
+    -fx-font-style: italic;
+    -fx-text-fill: #555;
+}
+.artigo-texto {
+    -fx-font-size: 14px;
+    -fx-line-spacing: 4px;
+    -fx-text-fill: #222;
+}

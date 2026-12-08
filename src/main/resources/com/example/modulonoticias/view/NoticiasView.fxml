@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.modulonoticias.controller.NoticiasController"
+            styleClass="conteudo">
+
+    <top>
+        <VBox spacing="8">
+            <padding><Insets top="16" right="20" bottom="8" left="20"/></padding>
+            <Label text="Gerenciar notícias" styleClass="titulo-pagina"/>
+            <ToolBar>
+                <Button text="Nova" onAction="#onNovo"/>
+                <Button text="Salvar" onAction="#onSalvar" styleClass="botao-primario"/>
+                <Button text="Excluir" onAction="#onExcluir" styleClass="botao-perigo"/>
+            </ToolBar>
+        </VBox>
+    </top>
+
+    <center>
+        <SplitPane dividerPositions="0.5">
+            <padding><Insets top="0" right="20" bottom="16" left="20"/></padding>
+
+            <TableView fx:id="table">
+                <columns>
+                    <TableColumn fx:id="colTitulo" text="Título" prefWidth="200"/>
+                    <TableColumn fx:id="colCategoria" text="Categoria" prefWidth="95"/>
+                    <TableColumn fx:id="colSituacao" text="Situação" prefWidth="80"/>
+                    <TableColumn fx:id="colDestaque" text="★" prefWidth="30"/>
+                    <TableColumn fx:id="colPublicacao" text="Publicação" prefWidth="110"/>
+                    <TableColumn fx:id="colAutor" text="Autor" prefWidth="100"/>
+                </columns>
+            </TableView>
+
+            <ScrollPane fitToWidth="true">
+                <VBox spacing="8">
+                    <padding><Insets top="10" right="14" bottom="14" left="14"/></padding>
+
+                    <Label fx:id="lblFormulario" styleClass="subtitulo-form"/>
+
+                    <Label text="Título *"/>
+                    <TextField fx:id="txtTitulo"/>
+
+                    <Label text="Resumo *"/>
+                    <TextArea fx:id="txtResumo" prefRowCount="3" wrapText="true"/>
+
+                    <Label text="Texto *"/>
+                    <TextArea fx:id="txtTexto" prefRowCount="10" wrapText="true"/>
+
+                    <Label text="Imagem de capa (arquivo ou endereço http)"/>
+                    <HBox spacing="6">
+                        <TextField fx:id="txtImagem" HBox.hgrow="ALWAYS"/>
+                        <Button text="Escolher..." onAction="#onEscolherImagem"/>
+                    </HBox>
+
+                    <GridPane hgap="10" vgap="8">
+                        <columnConstraints>
+                            <ColumnConstraints percentWidth="50"/>
+                            <ColumnConstraints percentWidth="50"/>
+                        </columnConstraints>
+                        <Label text="Categoria *" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                        <Label text="Situação *" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+                        <ComboBox fx:id="cbCategoria" maxWidth="Infinity" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                        <ComboBox fx:id="cbSituacao" maxWidth="Infinity" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+                    </GridPane>
+
+                    <CheckBox fx:id="chkDestaque" text="Destaque (aparece no topo do feed)"/>
+                    <Label fx:id="lblAutor" styleClass="feed-info"/>
+                    <Label text="Somente notícias com situação &quot;Publicada&quot; aparecem no feed."
+                           wrapText="true" styleClass="feed-info"/>
+                </VBox>
+            </ScrollPane>
+        </SplitPane>
+    </center>
+</BorderPane>

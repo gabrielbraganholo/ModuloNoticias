@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+
+<ScrollPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.modulonoticias.controller.NoticiaDetalheController"
+            fitToWidth="true" styleClass="conteudo">
+
+    <VBox spacing="12" maxWidth="860" styleClass="artigo">
+        <padding><Insets top="20" right="28" bottom="28" left="28"/></padding>
+
+        <Button text="← Voltar ao feed" onAction="#onVoltar"/>
+
+        <Label fx:id="lblCategoria" styleClass="etiqueta-categoria"/>
+
+        <Label fx:id="lblTitulo" wrapText="true" styleClass="artigo-titulo"/>
+        <Label fx:id="lblInfo" styleClass="feed-info"/>
+
+        <ImageView fx:id="imgCapa" fitWidth="760" preserveRatio="true"/>
+
+        <Label fx:id="lblResumo" wrapText="true" styleClass="artigo-resumo"/>
+        <Separator/>
+        <Label fx:id="lblTexto" wrapText="true" styleClass="artigo-texto"/>
+    </VBox>
+</ScrollPane>

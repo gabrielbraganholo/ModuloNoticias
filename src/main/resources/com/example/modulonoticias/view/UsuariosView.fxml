@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.modulonoticias.controller.UsuariosController"
+            styleClass="conteudo">
+
+    <padding><Insets top="16" right="20" bottom="16" left="20"/></padding>
+
+    <top>
+        <VBox spacing="8">
+            <padding><Insets bottom="8"/></padding>
+            <Label text="Usuários" styleClass="titulo-pagina"/>
+            <ToolBar>
+                <Button text="Novo" onAction="#onNovo"/>
+                <Button text="Salvar" onAction="#onSalvar" styleClass="botao-primario"/>
+                <Button fx:id="btnAtivar" text="Desativar" onAction="#onAlternarAtivo" styleClass="botao-perigo"/>
+            </ToolBar>
+        </VBox>
+    </top>
+
+    <center>
+        <TableView fx:id="table">
+            <columns>
+                <TableColumn fx:id="colNome" text="Nome" prefWidth="230"/>
+                <TableColumn fx:id="colEmail" text="E-mail" prefWidth="250"/>
+                <TableColumn fx:id="colPerfil" text="Perfil" prefWidth="120"/>
+                <TableColumn fx:id="colSituacao" text="Situação" prefWidth="100"/>
+                <TableColumn fx:id="colCriado" text="Cadastrado em" prefWidth="140"/>
+            </columns>
+        </TableView>
+    </center>
+
+    <bottom>
+        <VBox spacing="8">
+            <padding><Insets top="12"/></padding>
+            <Label fx:id="lblFormulario" styleClass="subtitulo-form"/>
+            <GridPane hgap="10" vgap="8">
+                <columnConstraints>
+                    <ColumnConstraints percentWidth="50"/>
+                    <ColumnConstraints percentWidth="50"/>
+                </columnConstraints>
+
+                <Label text="Nome *" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                <Label text="E-mail *" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+                <TextField fx:id="txtNome" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                <TextField fx:id="txtEmail" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+                <Label text="Perfil *" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                <Label fx:id="lblSenha" text="Senha" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+                <ComboBox fx:id="cbPerfil" maxWidth="Infinity" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+                <PasswordField fx:id="txtSenha" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+            </GridPane>
+        </VBox>
+    </bottom>
+</BorderPane>

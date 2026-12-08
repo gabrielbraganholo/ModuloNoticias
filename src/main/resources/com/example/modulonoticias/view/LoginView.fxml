@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<StackPane xmlns="http://javafx.com/javafx"
+           xmlns:fx="http://javafx.com/fxml"
+           fx:controller="com.example.modulonoticias.controller.LoginController"
+           styleClass="fundo-login">
+
+    <VBox styleClass="cartao" spacing="12" maxWidth="380" maxHeight="-Infinity">
+        <padding><Insets top="28" right="32" bottom="28" left="32"/></padding>
+
+        <Label text="Museu Treze de Maio" styleClass="titulo-app"/>
+        <Label text="Módulo de Notícias" styleClass="subtitulo"/>
+        <Separator/>
+
+        <Label text="E-mail"/>
+        <TextField fx:id="txtEmail" promptText="seu@email.com"/>
+
+        <Label text="Senha"/>
+        <PasswordField fx:id="txtSenha" promptText="Senha" onAction="#onEntrar"/>
+
+        <Button text="Entrar" onAction="#onEntrar" defaultButton="true"
+                maxWidth="Infinity" styleClass="botao-primario"/>
+
+        <HBox alignment="CENTER" spacing="4">
+            <Label text="Ainda não tem conta?"/>
+            <Hyperlink text="Criar conta" onAction="#onCriarConta"/>
+        </HBox>
+    </VBox>
+</StackPane>

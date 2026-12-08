@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<StackPane xmlns="http://javafx.com/javafx"
+           xmlns:fx="http://javafx.com/fxml"
+           fx:controller="com.example.modulonoticias.controller.CadastroController"
+           styleClass="fundo-login">
+
+    <VBox styleClass="cartao" spacing="10" maxWidth="380" maxHeight="-Infinity">
+        <padding><Insets top="28" right="32" bottom="28" left="32"/></padding>
+
+        <Label text="Criar conta" styleClass="titulo-app"/>
+        <Label text="Acompanhe as notícias do Museu Treze de Maio" styleClass="subtitulo" wrapText="true"/>
+        <Separator/>
+
+        <Label text="Nome"/>
+        <TextField fx:id="txtNome" promptText="Nome completo"/>
+
+        <Label text="E-mail"/>
+        <TextField fx:id="txtEmail" promptText="seu@email.com"/>
+
+        <Label text="Senha (mínimo 6 caracteres)"/>
+        <PasswordField fx:id="txtSenha"/>
+
+        <Label text="Confirmar senha"/>
+        <PasswordField fx:id="txtConfirmacao" onAction="#onCadastrar"/>
+
+        <HBox spacing="10" alignment="CENTER_RIGHT">
+            <padding><Insets top="8"/></padding>
+            <Button text="Voltar" onAction="#onVoltar" cancelButton="true"/>
+            <Button text="Cadastrar" onAction="#onCadastrar" defaultButton="true" styleClass="botao-primario"/>
+        </HBox>
+    </VBox>
+</StackPane>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<ScrollPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.modulonoticias.controller.PerfilController"
+            fitToWidth="true" styleClass="conteudo">
+
+    <VBox spacing="8" maxWidth="460">
+        <padding><Insets top="16" right="20" bottom="20" left="20"/></padding>
+
+        <Label text="Meu perfil" styleClass="titulo-pagina"/>
+
+        <HBox spacing="6">
+            <Label text="Perfil de acesso:"/>
+            <Label fx:id="lblPerfil" styleClass="etiqueta-categoria"/>
+        </HBox>
+
+        <Label text="Nome *"/>
+        <TextField fx:id="txtNome"/>
+
+        <Label text="E-mail *"/>
+        <TextField fx:id="txtEmail"/>
+
+        <Separator>
+            <padding><Insets top="8" bottom="4"/></padding>
+        </Separator>
+        <Label text="Trocar senha (opcional)" styleClass="subtitulo-form"/>
+
+        <Label text="Senha atual"/>
+        <PasswordField fx:id="txtSenhaAtual"/>
+
+        <Label text="Nova senha (mínimo 6 caracteres)"/>
+        <PasswordField fx:id="txtNovaSenha"/>
+
+        <Label text="Confirmar nova senha"/>
+        <PasswordField fx:id="txtConfirmacao"/>
+
+        <HBox alignment="CENTER_RIGHT">
+            <padding><Insets top="8"/></padding>
+            <Button text="Salvar" onAction="#onSalvar" styleClass="botao-primario" defaultButton="true"/>
+        </HBox>
+    </VBox>
+</ScrollPane>

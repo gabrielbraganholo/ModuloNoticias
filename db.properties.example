@@ -1,0 +1,8 @@
+# Arquivo de EXEMPLO da configuração do banco de dados.
+# Copie este arquivo para "db.properties" (na mesma pasta, raiz do projeto)
+# e coloque o usuário e a senha do seu MySQL.
+# O db.properties NÃO vai para o GitHub (está no .gitignore).
+
+db.url=jdbc:mysql://localhost:3306/museu_noticias?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=America/Sao_Paulo
+db.usuario=root
+db.senha=sua_senha_aqui

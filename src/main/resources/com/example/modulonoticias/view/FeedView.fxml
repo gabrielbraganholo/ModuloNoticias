@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.modulonoticias.controller.FeedController"
+            styleClass="conteudo">
+
+    <padding><Insets top="16" right="20" bottom="16" left="20"/></padding>
+
+    <top>
+        <VBox spacing="10">
+            <padding><Insets bottom="12"/></padding>
+            <Label text="Notícias" styleClass="titulo-pagina"/>
+            <HBox spacing="8" alignment="CENTER_LEFT">
+                <ComboBox fx:id="cbCategoria" promptText="Todas as categorias" prefWidth="220" onAction="#buscar"/>
+                <TextField fx:id="txtBusca" promptText="Buscar por palavra-chave..." HBox.hgrow="ALWAYS"
+                           onAction="#buscar"/>
+                <Button text="Buscar" onAction="#buscar" styleClass="botao-primario"/>
+                <Button text="Limpar" onAction="#onLimpar"/>
+                <Button text="Ler notícia" onAction="#onLer"/>
+            </HBox>
+            <Label text="Dê dois cliques numa notícia para ler o texto completo." styleClass="feed-info"/>
+        </VBox>
+    </top>
+
+    <center>
+        <TableView fx:id="table">
+            <columns>
+                <TableColumn fx:id="colDestaque" text="★" prefWidth="30"/>
+                <TableColumn fx:id="colCategoria" text="Categoria" prefWidth="100"/>
+                <TableColumn fx:id="colTitulo" text="Título" prefWidth="330"/>
+                <TableColumn fx:id="colResumo" text="Resumo" prefWidth="380"/>
+                <TableColumn fx:id="colAutor" text="Autor" prefWidth="150"/>
+                <TableColumn fx:id="colPublicacao" text="Publicação" prefWidth="115"/>
+            </columns>
+        </TableView>
+    </center>
+</BorderPane>
